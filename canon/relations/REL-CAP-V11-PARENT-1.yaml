@@ -27,4 +27,4 @@ gate_checks:
 # Primitive lifecycle (CONTRACT.md §7) — this relation was in effect
 # from V1.1's birth until the 2026-04 re-org closed it.
 valid_from: "2024-01-01"
-valid_to: "2026-04-01"
+valid_to: "2026-03-31"
